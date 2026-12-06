@@ -41,9 +41,12 @@ private:
     GameScreen screen_ = GameScreen::Title;
 
     sf::Font font_;
+    bool fontLoaded_ = false;
     sf::Texture bgSky_;
     sf::Texture bgMountains_;
     sf::Texture bgTrees_;
+    sf::Texture enemiesTex_;
+    sf::Texture bossTex_;
 
     AudioManager audio_;
     Level level_;
