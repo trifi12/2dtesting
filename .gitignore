@@ -1,0 +1,8 @@
+build/
+*.o
+*.obj
+*.exe
+pixel_knight_rpg
+.vscode/
+.idea/
+.DS_Store
